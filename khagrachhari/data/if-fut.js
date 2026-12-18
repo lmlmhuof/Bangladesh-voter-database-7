@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fut"]={"futikj":[11721],"futi":[51216,231996,96009],"futant":[117016],"futindr":[163837,7,75],"futulja":[271240],"futikja":[273493,344],"futuru":[323904,20607,114927],"futhoyau":[351215,2],"futoyali":[356419,2,35],"futfor":[424010],"futurot":[459435],"futri":[480578],"futrising":[480656]};

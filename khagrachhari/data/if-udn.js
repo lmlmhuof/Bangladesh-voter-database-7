@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:udn"]={"udng":[90227,9366,294,31632,153968,5956,20291],"udngomoni":[271830,700,442],"udngmoni":[272737,85,18651],"udngng":[275125],"udngka":[428578]};

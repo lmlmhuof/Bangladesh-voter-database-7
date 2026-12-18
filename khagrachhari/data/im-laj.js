@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:laj"]={"laju":[3500,171,75,79,183633,4873,75554,82900,56972,6464,93941],"lajenda":[3826],"lajuri":[38296],"laja":[85856],"lajupru":[99185],"lajoton":[199375],"lajina":[262694],"lajufa":[318308,282],"lajangma":[354714],"lajola":[438065]};

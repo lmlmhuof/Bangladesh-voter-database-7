@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngm"]={"ngma":[218838],"ngmra":[218895]};

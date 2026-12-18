@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dag"]={"dagasa":[6667],"daga":[6716]};

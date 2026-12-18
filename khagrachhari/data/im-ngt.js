@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngt"]={"ngthoyama":[332299,12]};

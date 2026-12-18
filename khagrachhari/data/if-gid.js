@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gid"]={"gidijoy":[485200,296,63]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nam"]={"namodar":[17537,11423,127031,293722],"namoloksj":[27772],"namul":[29948,40923,293914],"namosondr":[37918],"nam":[41273,50249,175353,67558,35352,10526,92641,9957],"namudin":[83623],"namij":[263292],"nambu":[286327],"namuya":[286373,32,5],"namana":[427932],"namokri":[468384,3],"namorusodar":[510838]};

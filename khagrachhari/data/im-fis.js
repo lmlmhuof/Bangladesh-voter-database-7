@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fis"]={"fisati":[270261,5],"fisilngo":[512197,109],"fisitring":[513631]};

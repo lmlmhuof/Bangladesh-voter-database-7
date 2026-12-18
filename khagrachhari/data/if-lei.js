@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lei"]={"lei":[121796],"leipeda":[121867,390116],"leiya":[500426,1,480,2599],"leipeta":[512276,5,1]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lao"]={"laongsu":[327284,151440],"laong":[329110,142129],"laomng":[351423],"laosung":[391299],"laoyen":[449007],"laoyasing":[475530]};

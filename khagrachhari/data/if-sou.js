@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sou"]={"souj":[293089],"soupru":[368071],"souki":[389413],"souo":[428592]};

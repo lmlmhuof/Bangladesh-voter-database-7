@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:puy"]={"puyati":[50718],"puya":[320255,97382,75291],"puyel":[421962],"puyngrima":[473647],"puyangs":[492198],"puyaji":[509251]};

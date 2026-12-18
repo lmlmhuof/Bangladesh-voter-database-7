@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sma"]={"sma":[115257,6808,7151,7730,3204,25736,296]};

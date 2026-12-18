@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:olu"]={"oluk":[145500],"olume":[336651]};

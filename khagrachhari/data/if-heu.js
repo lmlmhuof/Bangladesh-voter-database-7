@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heu"]={"heutja":[28054,96469,303388,24165,59926,794],"heukja":[512093]};

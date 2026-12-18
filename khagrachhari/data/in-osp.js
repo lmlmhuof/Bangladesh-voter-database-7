@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osp"]={"ospora":[4361,51665,52048,7402],"ospori":[24860],"ospodebi":[39467],"osp":[43623],"ospita":[63774]};

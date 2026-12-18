@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:heu"]={"heudi":[451808],"heu":[457440],"heuri":[496630],"heutja":[512405]};

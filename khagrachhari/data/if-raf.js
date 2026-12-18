@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:raf"]={"raful":[253000,51,100],"rafikul":[329651]};

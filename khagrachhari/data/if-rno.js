@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rno"]={"rnodhor":[2296],"rnomut":[18400]};

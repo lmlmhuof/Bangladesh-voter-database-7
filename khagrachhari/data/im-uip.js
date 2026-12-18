@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uip"]={"uipru":[474582],"uipa":[500680]};

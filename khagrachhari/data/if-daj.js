@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:daj"]={"dajendr":[14422,1482],"daje":[100528,221922],"daj":[175680],"daja":[498932]};

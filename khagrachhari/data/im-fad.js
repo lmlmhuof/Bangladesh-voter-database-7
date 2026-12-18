@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fad"]={"fadoni":[97247],"faduni":[97500],"fadori":[287597],"fadima":[430162],"fad":[470675]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buo"]={"buongpru":[392230],"buoyalja":[494170],"buoya":[502186],"buorngse":[512239]};

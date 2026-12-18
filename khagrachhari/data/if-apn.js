@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apn"]={"apngsi":[186427],"apng":[502720]};

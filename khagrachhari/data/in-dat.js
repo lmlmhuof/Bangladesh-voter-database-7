@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dat"]={"datu":[60098,32926,2001],"data":[150222,134872],"datol":[297472],"dataram":[394737]};

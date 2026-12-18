@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gab"]={"gabur":[57574,264],"gabi":[80446,62015],"gabalapa":[103064],"gabodje":[127880],"gabala":[322895,6,12,55,98],"gabosa":[344712],"gabodhon":[387000],"gabu":[394816],"gabuja":[448398],"gabingsa":[459564]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ktp"]={"ktpru":[475037]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:osr"]={"osri":[286776]};

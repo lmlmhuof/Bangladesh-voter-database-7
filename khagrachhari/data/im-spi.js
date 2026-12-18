@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:spi"]={"spi":[149442]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ate"]={"ate":[98774,2253],"atemoni":[101018,190909],"atendr":[106791]};

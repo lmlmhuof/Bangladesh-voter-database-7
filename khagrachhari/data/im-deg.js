@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:deg"]={"degesri":[6203,35],"degenosri":[8298]};

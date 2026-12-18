@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tep"]={"tepantor":[25093,9203,34915,356841],"tepi":[33761,2931,10541],"tepolo":[51522],"tepu":[112851],"tepona":[276184],"tependr":[471286]};

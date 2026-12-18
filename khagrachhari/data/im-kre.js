@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kre"]={"kreipen":[1760,59],"kredomuki":[300895],"krem":[461954,8101,16245],"krek":[469926]};

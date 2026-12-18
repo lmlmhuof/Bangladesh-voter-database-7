@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fil"]={"filang":[9276,19475,194372],"filomina":[80106],"filja":[91634],"filangti":[195334,18106]};

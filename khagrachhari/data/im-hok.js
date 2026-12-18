@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hok"]={"hokila":[3636],"hokray":[6211,1177],"hokiti":[7710,6764,202824],"hokarani":[51874,97090,56,12,163],"hokori":[59622],"hokuli":[122049],"hokoburi":[138600],"hokon":[187474,58904,1197,18405,30,71543,46890,33329,2289,10,2],"hokurunesa":[298964],"hokuren":[305269],"hokene":[401294],"hokabali":[406591],"hokibi":[469292]};

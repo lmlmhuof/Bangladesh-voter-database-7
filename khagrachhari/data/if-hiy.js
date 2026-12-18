@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hiy"]={"hiyotja":[2013],"hiya":[37942,145600,103,31,31054,48,223,69139,35332],"hiyasing":[38756,422634],"hiyakot":[253698],"hiyonti":[429115],"hiyomohon":[442732]};

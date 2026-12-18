@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ugu"]={"ugute":[46147],"ugutja":[130641,368360],"ugudomuni":[158670],"uguribe":[172521],"ugurikja":[270752,172,103,23488,12240,202],"ugu":[278611],"ugulng":[286045],"ugud":[494034]};

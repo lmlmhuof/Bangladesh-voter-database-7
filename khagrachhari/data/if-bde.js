@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bde"]={"bdefng":[486641]};

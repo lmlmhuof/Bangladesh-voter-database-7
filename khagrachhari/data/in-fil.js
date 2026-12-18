@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fil"]={"filip":[3199,72023,54496,212535,17937],"filang":[6081],"filina":[25945],"filolojist":[110807],"filis":[147629],"filoton":[157021],"filisa":[215741],"filimon":[405313],"filipos":[421411]};

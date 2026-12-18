@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rki"]={"rkirtimoy":[49332],"rkiti":[81991,135589,296125]};

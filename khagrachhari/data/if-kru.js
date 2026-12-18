@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kru"]={"kru":[390066],"krua":[453272]};

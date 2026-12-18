@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usn"]={"usnathoya":[2587],"usnuni":[2859],"usni":[45615],"usn":[89668],"usnatho":[192287],"usng":[448155]};

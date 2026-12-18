@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ugo"]={"ugotj":[2076],"ugotjaram":[9875],"ugosa":[13426],"ugoja":[38373],"ugoluki":[130892],"ugorikja":[294533],"ugondr":[362450]};

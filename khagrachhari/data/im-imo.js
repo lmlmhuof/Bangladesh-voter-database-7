@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imo"]={"imotiyaj":[71645,821,36,283457],"imos":[114216]};

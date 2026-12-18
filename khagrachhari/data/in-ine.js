@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ine"]={"inetana":[33568],"inesa":[70043,359949],"inesi":[132227],"inetol":[133903],"inema":[307093],"inejama":[501268]};

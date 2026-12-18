@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rmo"]={"rmoy":[103091,168658]};

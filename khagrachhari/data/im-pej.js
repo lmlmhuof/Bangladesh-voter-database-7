@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pej"]={"pejnali":[36511],"peja":[96615,402361,6186],"pejondri":[110857],"pejekje":[125184],"pejori":[131875,143022,224453,11587,231],"pejon":[132936],"peji":[268501],"pejabo":[286300,212684],"pejangbi":[323271],"pejebo":[505214],"pejabuya":[505760,7132]};

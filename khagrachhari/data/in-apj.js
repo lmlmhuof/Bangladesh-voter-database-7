@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:apj"]={"apjeimi":[3236],"apjang":[31598],"apjama":[279223],"apjayon":[456878]};

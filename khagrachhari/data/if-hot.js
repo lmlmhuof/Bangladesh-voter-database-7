@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hot"]={"hotripura":[7499],"hotona":[9066],"hotendr":[51884,414,69058,28315,31,135693,201677,610,51,2850],"hotaray":[200922],"hothat":[218567,1923],"hotsan":[224166],"hoturu":[276961],"hotend":[284929],"hota":[376179,187],"hotaram":[377695,8405,19,157,30],"hotoram":[388101],"hotagula":[512183,167,2]};

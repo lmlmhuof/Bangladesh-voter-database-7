@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sji"]={"sjia":[16642],"sji":[20593,64779],"sjisng":[444350]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rek"]={"reka":[51412,89,426999],"reku":[59520],"rekoti":[74270],"rekja":[146720],"rekat":[202165],"rekomot":[261395,127729,2319],"rekaj":[433822],"rekrosa":[483893],"reko":[512617]};

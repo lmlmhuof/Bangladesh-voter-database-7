@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gak"]={"gakulja":[49766],"gaken":[57215],"gakja":[72352],"gaks":[161576],"gaku":[383403,93,6]};

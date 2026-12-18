@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lau"]={"laudng":[14554],"laung":[91851],"laupe":[148827],"lauta":[148924],"laubi":[149003],"lau":[179494,259328],"laukra":[192065],"lauma":[292643],"laupru":[331549,117392,58130],"lausan":[448129],"lausing":[462990]};

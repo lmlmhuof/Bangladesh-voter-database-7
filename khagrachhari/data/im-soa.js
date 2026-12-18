@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:soa"]={"soati":[221960],"soagi":[272111],"soa":[375564,41451],"soau":[394684]};

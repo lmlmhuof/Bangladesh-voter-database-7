@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nse"]={"nsehomala":[1088]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:utn"]={"utng":[178859],"utngk":[275288]};

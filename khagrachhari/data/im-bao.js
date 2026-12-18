@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bao"]={"baoni":[45618,390368,629,18],"baobi":[107740,30982,25206],"baoyanoti":[149463],"baoyali":[323443],"baoya":[497696],"baodi":[497932],"baoli":[504332]};

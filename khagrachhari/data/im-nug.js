@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nug"]={"nuguloksi":[11930,189171,241040],"nugul":[201219],"nuguloti":[213455,3116,243073,100,36,22],"nugu":[442202],"nugra":[455489]};

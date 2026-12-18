@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngp"]={"ngpru":[38177,1847,314499]};

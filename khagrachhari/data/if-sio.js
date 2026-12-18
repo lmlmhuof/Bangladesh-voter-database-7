@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sio"]={"sio":[11693,93709,79342,147902,93092],"siopuna":[48123],"siongsa":[51581],"sioronjon":[56485,157041,138408],"siong":[333030,133611],"siori":[457147]};

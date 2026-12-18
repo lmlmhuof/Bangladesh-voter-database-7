@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:utj"]={"utjol":[6293,95368],"utjola":[124649]};

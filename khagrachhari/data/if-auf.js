@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:auf"]={"aufa":[365448,97572]};

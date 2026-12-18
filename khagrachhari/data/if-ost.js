@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ost"]={"ostobosu":[30347,22404,15900,244484,2,1],"ost":[30436,38321,244388,36],"ostodhon":[39592],"ostorisi":[149920],"ostrodhor":[164183,197,8],"ostr":[164281,14],"ostomi":[352422],"ostab":[401470],"ostor":[401542],"ostidhon":[470345]};

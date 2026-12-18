@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tau"]={"taukati":[8042],"tauni":[157501,128,267366,15553,53662],"taulung":[279892,165051,364],"taukiti":[488095]};

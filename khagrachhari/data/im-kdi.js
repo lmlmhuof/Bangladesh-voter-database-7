@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kdi"]={"kdini":[277696]};

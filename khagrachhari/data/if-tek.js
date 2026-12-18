@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tek"]={"tekja":[140046],"teksendr":[171798,2,1,697,181],"tekendr":[200904]};

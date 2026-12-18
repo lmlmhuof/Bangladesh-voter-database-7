@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dru"]={"drun":[34927,422422]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tug"]={"tug":[5491,100236],"tugja":[40186,271005],"tugurukja":[90078],"tugulubja":[110298],"tugulngbja":[122764],"tugulungyja":[122952],"tugo":[133342],"tugu":[142988],"tugurikja":[277997,2,11830],"tugolunge":[280675],"tugutja":[280908],"tugendr":[287505],"tuguluk":[443580],"tugimng":[480093]};

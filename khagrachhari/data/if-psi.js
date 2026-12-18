@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:psi"]={"psi":[275625,6,137],"psing":[286537,339,7184,30,51398]};

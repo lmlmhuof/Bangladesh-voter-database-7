@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kia"]={"kiau":[6204],"kia":[339878]};

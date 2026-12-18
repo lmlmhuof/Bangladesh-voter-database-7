@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ond"]={"ondh":[5252,455523],"onda":[10045],"ondholila":[13262],"ondosri":[49845,973],"ondhobala":[128620],"ondolika":[146620],"ondhorani":[150120],"ondorini":[176262],"ondur":[276006,29,6,19],"ond":[279402,10134],"ondja":[284674],"onduri":[443972],"ondolota":[457077],"ondhobi":[487194],"ondini":[490266]};

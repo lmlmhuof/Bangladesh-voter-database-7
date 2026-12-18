@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bug"]={"bugoki":[54248],"bugoni":[97295],"bugoti":[201078,90131],"bugirung":[220881],"bugirng":[221738,119971,76,35930],"bugoli":[280961,233780],"bugibng":[320019],"bugori":[382578,5142,2,124525],"bugiri":[447528,22852,407,108,74],"bugon":[455642],"bugopoti":[456786]};

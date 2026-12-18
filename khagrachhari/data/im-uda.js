@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uda"]={"udanosri":[2848],"udalati":[185230,1533],"udaloti":[185453],"udarani":[213715,69,60],"uda":[213889,215797],"udarung":[221058],"udasri":[291089,2871,204],"uday":[320193,161394],"udari":[488442,16,306,15,187]};

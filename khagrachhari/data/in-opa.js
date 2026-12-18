@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:opa"]={"oparti":[93771],"opayon":[133617,322399],"oparika":[140854,145637],"opalika":[304066],"opar":[434512],"opant":[498847]};

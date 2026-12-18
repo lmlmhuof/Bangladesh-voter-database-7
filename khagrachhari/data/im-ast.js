@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ast"]={"astoloksi":[21087,1,265724],"ast":[112999,5844,109619,47563],"astomala":[282252],"astosri":[286814],"asto":[447225]};

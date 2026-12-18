@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:itj"]={"itjogi":[9866],"itjugi":[10544,268418],"itjuyali":[80554],"itjuki":[101650],"itjegi":[152469],"itjali":[335570,42756,134645],"itjubi":[382672],"itjoki":[504320,299]};

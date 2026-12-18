@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ted"]={"tedi":[19334,196619,6],"tediray":[36104],"tedoma":[458714]};

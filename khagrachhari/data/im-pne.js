@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pne"]={"pnema":[495838,153]};

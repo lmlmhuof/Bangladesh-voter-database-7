@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doh"]={"dohita":[8654,43700],"dohori":[8977,157,112292,348938],"dohendri":[14860],"dohila":[15159,250,111,27,36023,659,39,249],"dohondri":[15730,134089],"dohi":[44389,120,141,357],"dohir":[44426],"dohibala":[44612,515],"dohindri":[148976],"dohong":[149857],"dohonosri":[236695],"dohor":[289210],"dohoti":[295251],"doh":[470003]};

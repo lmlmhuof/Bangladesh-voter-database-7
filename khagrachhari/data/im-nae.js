@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nae"]={"nae":[81181,398649],"naeti":[291080,3]};

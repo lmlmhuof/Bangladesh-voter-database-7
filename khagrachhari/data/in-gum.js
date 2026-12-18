@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gum"]={"gumoti":[2606],"gumes":[23724,245190],"gumuo":[31782],"gumota":[44370],"gum":[48971,170041,129728],"gumont":[68831],"gumeta":[100357],"gumisri":[291359],"gumbadhon":[345553],"gumu":[390928,47838,54575],"gumufu":[391970],"gumomopru":[405923],"gumparani":[427786],"gumjupru":[443528],"gumuba":[447714],"gumupru":[454999,51316]};

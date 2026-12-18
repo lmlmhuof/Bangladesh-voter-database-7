@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lun"]={"lungnge":[7554],"lungdhukj":[27566],"lungba":[40185],"lungtung":[272082],"lundur":[380466,9],"lung":[445239],"lungse":[480127],"lundr":[495238]};

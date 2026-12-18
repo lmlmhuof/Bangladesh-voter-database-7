@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:het"]={"hetungyja":[148175],"heten":[185830,20,8,111,43],"hetri":[222768],"hetripudi":[223813,99414,34],"hetolila":[272597,37],"heto":[272598,128],"hetangma":[446975],"hetolilja":[456951],"hetoloksi":[488716,6,221,83],"hetendri":[490241],"hetu":[494289,15],"hetribi":[512348]};

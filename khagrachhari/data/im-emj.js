@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:emj"]={"emjasing":[1130,478]};

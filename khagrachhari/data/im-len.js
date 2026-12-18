@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:len"]={"lenojuti":[1559,318915],"lentibi":[3118],"lengki":[14928],"lendi":[24683,3617,414468],"lenu":[56640,2],"lenjuri":[79801,414407],"leni":[97305,7884,17601,185476],"lengungi":[122085],"lengjongi":[122422],"lenondri":[148863],"lenguri":[320900],"lenosu":[363819],"lengi":[435502,69021],"lengjani":[496646],"lengsumi":[497390]};

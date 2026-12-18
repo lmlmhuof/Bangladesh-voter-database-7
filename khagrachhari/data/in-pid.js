@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pid"]={"pidima":[95754],"pidija":[130828],"pidor":[137483],"pidolo":[176187],"pidi":[179310,91981],"pideye":[269116],"pidibo":[439387]};

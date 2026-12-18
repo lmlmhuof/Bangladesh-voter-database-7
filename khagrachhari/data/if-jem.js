@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jem"]={"jem":[36606],"jemot":[168855],"jemont":[186996],"jemu":[467262,352]};

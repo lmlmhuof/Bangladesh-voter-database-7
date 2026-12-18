@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pil"]={"pilokoti":[605,217553],"pili":[1731],"pilu":[115505],"pilangti":[195626,75,17529],"pilukoti":[213049],"pilika":[295809],"piluma":[334380],"pilomuhi":[494365],"pilnglota":[502845,3930],"pilng":[507755]};

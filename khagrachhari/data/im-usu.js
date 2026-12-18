@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usu"]={"usuinu":[81039,411395],"usuka":[184836],"usuoyng":[349428,138443,16528,312],"usung":[371864,60536,42124,5990,693,205],"usuong":[377906,96516],"usui":[433240],"usuiyang":[434501],"usungpru":[443140],"usuoyang":[504697]};

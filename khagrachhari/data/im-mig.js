@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mig"]={"migisji":[8587],"migina":[102151],"migrobala":[132035],"migosita":[160480],"migini":[201124,237785],"mig":[228439],"migobi":[280874],"migerung":[334828],"migi":[453693,158,226,23651],"migoni":[462447],"migonobi":[462792],"migoli":[486279,137]};

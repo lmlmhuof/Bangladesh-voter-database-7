@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pem"]={"pemini":[7696],"pemoni":[8416],"pemesu":[32070],"pematu":[39564],"pemas":[100475],"pemendr":[103706],"pema":[121117,154762],"pemana":[122570],"pemerika":[132080],"pemoronjon":[222387],"pemi":[224146],"pemok":[489733]};

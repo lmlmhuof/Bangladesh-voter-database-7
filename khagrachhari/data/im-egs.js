@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:egs"]={"egsbori":[232954]};

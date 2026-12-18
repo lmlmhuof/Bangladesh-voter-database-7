@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:snd"]={"sndo":[222272,43],"sndr":[506213]};

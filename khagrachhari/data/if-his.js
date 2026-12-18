@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:his"]={"hisopram":[106472],"hist":[132112],"hisu":[137448],"hisja":[322966],"hisor":[426255]};

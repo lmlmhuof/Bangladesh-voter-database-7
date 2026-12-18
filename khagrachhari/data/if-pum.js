@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pum"]={"pumendr":[8378,80,374,25],"pum":[120862],"pumporam":[212446],"pumpoking":[218527],"pumadar":[228569],"pumang":[277723]};

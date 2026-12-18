@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lsr"]={"lsri":[14509,205417]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fug"]={"fugira":[5680],"fug":[513098]};

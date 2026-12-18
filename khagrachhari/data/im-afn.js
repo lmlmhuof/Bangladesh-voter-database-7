@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:afn"]={"afngsing":[752],"afng":[31843],"afngse":[476742]};

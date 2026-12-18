@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nto"]={"ntoya":[10932,429082],"ntoyona":[105677]};

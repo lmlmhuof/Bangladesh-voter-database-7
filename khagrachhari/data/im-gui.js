@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gui"]={"guijati":[212422],"guisori":[285241],"guisuri":[285692,45],"guimapru":[478891],"guiputi":[513538]};

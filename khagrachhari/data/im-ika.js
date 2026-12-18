@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ika"]={"ikaton":[143131,80],"ika":[176938,244001]};

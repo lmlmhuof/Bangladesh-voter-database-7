@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:okr"]={"okring":[16231],"okrasing":[185953],"okrasng":[193171],"okra":[258534,67442,58651,125076],"okri":[325960,5096,25135,28166,124348],"okrano":[388991,79809],"okrona":[411035],"okroma":[439146],"okroiyang":[490470]};

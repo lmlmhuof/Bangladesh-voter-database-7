@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utk"]={"utki":[20290],"utkolika":[312264,1]};

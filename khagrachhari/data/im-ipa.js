@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ipa"]={"ipa":[12132,309649,69211,35682,31567],"ipangkra":[449042]};

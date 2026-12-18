@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rio"]={"riong":[24349,65318,97872,256763,40907],"riongj":[24380,1451],"riongpru":[482018]};

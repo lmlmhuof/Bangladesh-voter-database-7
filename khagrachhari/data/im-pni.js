@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pni"]={"pni":[20330,200423,82,269520,136,111],"pnika":[130226]};

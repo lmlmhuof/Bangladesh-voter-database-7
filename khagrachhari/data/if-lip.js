@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lip"]={"lipja":[4854,37802,21,123279,87,5748,280049],"lipulj":[100428],"lipje":[108762],"lipe":[161392],"lipa":[170179],"lipti":[173959],"lipon":[278441],"lipoton":[285912,139598],"liprusa":[435510]};

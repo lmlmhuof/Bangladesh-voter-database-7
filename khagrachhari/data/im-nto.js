@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nto"]={"ntongini":[8191,622],"ntorung":[237064]};

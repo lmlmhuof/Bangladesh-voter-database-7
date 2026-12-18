@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mio"]={"miolal":[2050],"mioforui":[21090],"miofori":[32532,88,13758,8528],"miob":[160358]};

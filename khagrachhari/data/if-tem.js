@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tem"]={"temorang":[7770],"tempu":[7878],"temio":[152157],"temit":[152177],"temja":[179071,329924,4389,292,71,418],"temopala":[228576],"temiy":[258030],"temel":[274653,344],"temosoron":[491923,18],"tem":[492214],"temo":[512938],"temora":[513303]};

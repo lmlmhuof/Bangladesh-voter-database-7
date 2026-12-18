@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:les"]={"les":[51200],"leson":[52536,1801,53030,8181,196002,140831],"lesi":[131109],"leses":[293922],"lesena":[323190]};

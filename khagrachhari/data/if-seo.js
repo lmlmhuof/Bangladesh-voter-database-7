@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seo"]={"seongpru":[37176,2853,404353],"seong":[40834,152420,304514],"seongri":[89412,179864],"seogalja":[308081],"seodhuri":[335409]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uam"]={"uamng":[21731,68189,271381,77633],"uamoni":[179390]};

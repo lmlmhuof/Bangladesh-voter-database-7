@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dng"]={"dng":[1026,2142,134312,249211,106991,19493],"dngbala":[23552],"dngki":[26165],"dngobi":[48994,49529,223586,117365],"dngngo":[99152],"dngputi":[138101],"dngomoni":[159305],"dngfa":[187252],"dngbi":[259860,14440],"dngja":[308078],"dngjagula":[312409],"dngola":[425012],"dngula":[457154],"dngngoya":[512358],"dngulo":[513111]};

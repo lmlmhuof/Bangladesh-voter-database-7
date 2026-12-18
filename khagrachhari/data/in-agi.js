@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:agi"]={"agima":[38330,94,290841,62689],"agi":[79217,362287,35106]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:prm"]={"prmuki":[107048],"prmala":[133397,26165,6372,269910,51149,340]};

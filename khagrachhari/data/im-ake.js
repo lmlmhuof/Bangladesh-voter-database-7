@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ake"]={"akerengma":[7705],"aker":[17782],"akei":[19976],"akemon":[72485],"akeja":[224782],"akeng":[275350],"akera":[298599],"akere":[298774,146954],"akerenesa":[301716,144014,79],"akerun":[349690],"akeron":[349979],"aken":[370017],"akein":[410120],"akese":[417702],"akebenesa":[446032],"akema":[507709]};

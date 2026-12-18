@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pno"]={"pnoson":[47513],"pnojoy":[184715,2196],"pnodhaniya":[197728],"pnoyon":[208281]};

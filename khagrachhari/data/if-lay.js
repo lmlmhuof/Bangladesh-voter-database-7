@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lay"]={"layendr":[12421],"layekujaman":[82588],"laya":[218305,282195,7272,97,4,5290],"lay":[220862,51128],"layek":[248775,228,289,74],"layng":[281030,6],"layeb":[407031]};

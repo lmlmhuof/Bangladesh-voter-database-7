@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pef"]={"pefuya":[511995,5]};

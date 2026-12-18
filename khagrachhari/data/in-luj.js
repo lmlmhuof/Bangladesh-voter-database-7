@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:luj"]={"lujeray":[293869],"lujendr":[496284,406]};

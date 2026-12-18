@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pej"]={"pejuri":[15299],"pejebje":[100551],"peja":[101547,377206],"pejab":[176147],"pejal":[245006],"pejus":[463507],"pejabuya":[512284]};

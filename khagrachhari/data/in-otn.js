@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:otn"]={"otngti":[1090],"otng":[214463,68116]};

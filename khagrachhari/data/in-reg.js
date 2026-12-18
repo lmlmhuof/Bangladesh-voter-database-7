@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:reg"]={"reguna":[39657],"regan":[160131],"regj":[462460,16440],"regono":[470872],"regja":[495343,472],"regrase":[497760],"regjasu":[497999]};

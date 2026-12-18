@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bey"]={"beyalja":[93037,421452],"beyatja":[132877,295798,4],"beye":[307347],"beyasot":[327443],"beyaj":[333180]};

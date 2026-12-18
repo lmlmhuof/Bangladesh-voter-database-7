@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:buy"]={"buya":[102877,236,37696,33587,1220,1000,2725,195358,124263,2],"buyombi":[271630],"buyamala":[387437],"buyatekja":[439379],"buyang":[495450]};

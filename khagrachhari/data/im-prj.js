@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:prj"]={"prjomiye":[189453]};

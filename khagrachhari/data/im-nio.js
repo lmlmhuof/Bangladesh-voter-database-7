@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nio"]={"nioya":[41220],"nioti":[149166],"niongkra":[188545,137728,100,2943,17115,4720,6,471,6,1,60,32,85,7261,2783,76852],"niosob":[228715,102],"niomasng":[326474],"niobala":[383588],"niomasing":[435265],"niongkri":[489324],"niomala":[511973,150,270]};

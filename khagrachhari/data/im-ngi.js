@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngi"]={"ngini":[6769,170839,143349],"ngi":[131862,312443]};

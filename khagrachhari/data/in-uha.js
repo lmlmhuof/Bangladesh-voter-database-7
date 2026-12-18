@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uha"]={"uhangnu":[81564],"uhab":[364827],"uhalau":[470756],"uha":[495868],"uhapru":[508673]};

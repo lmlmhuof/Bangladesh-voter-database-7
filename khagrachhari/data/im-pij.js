@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pij"]={"pijurani":[54227],"pija":[101263,6],"pijedi":[130514],"pijira":[190518],"pijuri":[278188],"piji":[503935],"pijirikja":[504040],"pijusngja":[506003],"pijama":[506012]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:otn"]={"otngkosri":[275803],"otngbi":[293935]};

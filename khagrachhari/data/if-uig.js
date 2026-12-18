@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uig"]={"uigj":[377917,13353]};
