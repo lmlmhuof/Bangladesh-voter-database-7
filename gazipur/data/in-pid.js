@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pid"]={"pidim":[101935,393357],"pidarifikeson":[797292]};

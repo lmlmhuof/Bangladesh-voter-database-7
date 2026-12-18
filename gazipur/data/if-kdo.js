@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kdo"]={"kdokar":[179914,931169,71023,840596,639210]};

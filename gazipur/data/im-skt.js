@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:skt"]={"skt":[883905]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:okt"]={"oktor":[39139],"oktar":[807304,429,548378,4012,3631,210388,428393]};

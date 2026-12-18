@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:egn"]={"egnes":[1112156]};

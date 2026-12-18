@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doa"]={"doa":[1890420]};

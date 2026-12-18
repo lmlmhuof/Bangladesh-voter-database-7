@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:luj"]={"lujan":[85148,815226]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:akm"]={"akm":[309683,157820,2255,91685,210431,352406,22860],"akmojamel":[550388]};

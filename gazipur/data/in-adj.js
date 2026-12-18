@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:adj"]={"adja":[1797170,8130,53992,165978,11675,117],"adj":[1890397],"adjadasi":[1938971]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:arm"]={"armina":[411349,483245],"armini":[1082631],"armi":[1431518],"armot":[1883922]};

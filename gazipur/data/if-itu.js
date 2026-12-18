@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itu"]={"itu":[269730,246813,1446698],"itub":[1289407]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lng"]={"lngkesbor":[55260,108469,400511],"lngkembor":[461179],"lngu":[824546],"lngngesbor":[998413],"lngferosor":[1012345],"lngkesosbor":[2060410]};

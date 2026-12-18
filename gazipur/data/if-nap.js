@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nap"]={"napoth":[42439],"napendr":[473888],"napal":[993383]};

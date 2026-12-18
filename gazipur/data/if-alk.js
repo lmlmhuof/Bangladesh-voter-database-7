@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alk"]={"alkodom":[1332324],"alkadori":[1752004]};

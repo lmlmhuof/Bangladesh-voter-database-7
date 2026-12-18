@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dua"]={"duasis":[2665822]};

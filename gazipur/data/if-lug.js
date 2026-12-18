@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lug"]={"luges":[1099946]};

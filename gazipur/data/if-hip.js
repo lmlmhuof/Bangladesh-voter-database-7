@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hip"]={"hipar":[156161],"hipendr":[1225450],"hipu":[2511566]};

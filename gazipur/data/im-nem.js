@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nem"]={"nemojan":[197874],"nematon":[213309,803230],"nemoful":[340851],"nem":[682780],"nemota":[860573],"nemusa":[1024100,1826,2,2,39,2,497944,1026167],"nemola":[1207509],"nemora":[1335195],"nema":[1461631],"nemoti":[1716688],"nemunenesa":[2214250],"nemuja":[2346679,14570]};

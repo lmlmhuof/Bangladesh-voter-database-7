@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ku"]={"ku":[119335,144584,950608,1294547]};

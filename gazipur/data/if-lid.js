@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lid"]={"liden":[139599],"lidon":[414261],"lidu":[1003924,685254],"lidam":[1240119,1592]};

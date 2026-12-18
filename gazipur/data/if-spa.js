@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:spa"]={"spahani":[1867573]};

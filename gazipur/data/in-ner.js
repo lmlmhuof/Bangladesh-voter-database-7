@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ner"]={"nerofotun":[1108674],"nerojul":[1270488],"nerin":[1753661],"nerolpoti":[2541699],"nerius":[2641662]};

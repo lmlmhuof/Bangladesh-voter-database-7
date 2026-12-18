@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:af"]={"af":[1010477,1160748,377272]};

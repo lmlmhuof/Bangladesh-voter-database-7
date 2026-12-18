@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:omp"]={"ompika":[2022020]};

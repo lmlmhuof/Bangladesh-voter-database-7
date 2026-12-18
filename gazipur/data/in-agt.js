@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:agt"]={"agtmala":[1018961]};

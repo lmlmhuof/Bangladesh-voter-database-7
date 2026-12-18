@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:skm"]={"skm":[563652,235]};

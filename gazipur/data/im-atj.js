@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atj"]={"atjamer":[2209465,10]};

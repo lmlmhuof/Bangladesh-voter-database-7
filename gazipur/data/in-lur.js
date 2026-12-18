@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lur"]={"lurdomeri":[1052102,1578572,1917,3014,1321],"lurd":[2656196,2857,12735,3658]};

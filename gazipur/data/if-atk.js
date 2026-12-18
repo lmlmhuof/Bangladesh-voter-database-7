@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atk"]={"atkudin":[2336241]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dng"]={"dngsot":[1433067],"dngsor":[2652290]};

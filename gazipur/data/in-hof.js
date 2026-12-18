@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hof"]={"hofikul":[340733],"hofotekar":[687875],"hofijur":[895754,168509,1152646],"hofidur":[997466],"hofeja":[2605479]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:plj"]={"pljasid":[2668405,32890],"pljanet":[2673979]};

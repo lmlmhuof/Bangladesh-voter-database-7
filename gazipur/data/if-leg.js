@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leg"]={"legu":[246169],"legot":[610320,139542],"legur":[1302302]};

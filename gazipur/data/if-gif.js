@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gif"]={"giful":[1199924,764,5996,185]};

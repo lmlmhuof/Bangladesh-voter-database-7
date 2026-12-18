@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:stf"]={"stfor":[1040218]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:emk"]={"emke":[88053,618849],"emkamorujaman":[1254230]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:deg"]={"degu":[998584,1514736],"degendr":[1550808,489728,14]};

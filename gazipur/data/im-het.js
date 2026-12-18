@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:het"]={"hetara":[198378],"hetera":[696162],"heti":[1277854]};

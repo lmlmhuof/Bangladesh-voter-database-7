@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tsa"]={"tsan":[2027581,25621]};

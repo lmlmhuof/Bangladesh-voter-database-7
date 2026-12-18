@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tja"]={"tjayebul":[31605],"tjayeba":[554651,371849],"tjayaba":[559236],"tjayjeba":[571566],"tjaba":[1133977],"tjayib":[1196488],"tjansi":[2656647]};

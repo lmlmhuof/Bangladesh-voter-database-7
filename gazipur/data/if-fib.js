@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fib"]={"fibaj":[710560]};

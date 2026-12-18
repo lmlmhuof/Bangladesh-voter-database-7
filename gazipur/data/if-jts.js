@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jts"]={"jtser":[296592,502865]};

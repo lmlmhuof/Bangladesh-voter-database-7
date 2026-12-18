@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dmo"]={"dmo":[522760,19437],"dmomoyajem":[530260],"dmohamod":[556232]};

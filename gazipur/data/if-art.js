@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:art"]={"artdar":[922129],"artab":[1084999],"artos":[1547218,773940],"artoj":[2635355],"art":[2642351],"arthar":[2663868,25208,10284],"arthir":[2687908]};

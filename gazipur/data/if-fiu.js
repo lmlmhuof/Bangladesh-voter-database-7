@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fiu"]={"fiurifikeson":[2651476]};

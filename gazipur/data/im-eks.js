@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eks"]={"eksamun":[2370505,285159]};

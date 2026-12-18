@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gei"]={"geirod":[1613417]};

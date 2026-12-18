@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:odu"]={"odur":[108760],"oduri":[260176,1819608],"oduda":[397980,336216,1069592,67],"odura":[442359],"odunonesa":[1105716],"oduta":[1803015],"oduroban":[2060580],"odud":[2139530],"oduna":[2687247,40975],"odu":[2691278]};

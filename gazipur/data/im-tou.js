@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tou"]={"toumun":[2315009,22,8],"touyon":[2315058]};

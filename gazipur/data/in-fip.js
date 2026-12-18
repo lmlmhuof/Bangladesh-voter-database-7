@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fip"]={"fipotin":[2066307]};

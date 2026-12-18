@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jba"]={"jbala":[2007720]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:klo"]={"kloment":[2630781,1281,5721,27922,35949],"klomen":[2648532]};

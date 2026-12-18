@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uka"]={"ukafa":[194219],"ukaludin":[1048732],"ukal":[1293423,6832,34,512240,43784,382692,9457,175894],"ukalodin":[1707519]};

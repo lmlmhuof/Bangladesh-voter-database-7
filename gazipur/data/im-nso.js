@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nso"]={"nson":[1248683,627293],"nsola":[2664031]};

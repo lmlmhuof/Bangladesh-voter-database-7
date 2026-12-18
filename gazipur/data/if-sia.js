@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sia"]={"siastar":[471919],"sia":[2060671],"sian":[2677948]};

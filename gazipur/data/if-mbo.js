@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mbo"]={"mbornokar":[602336],"mbogiy":[663949],"mbopon":[1044060,1340549],"mborgiy":[2353828]};

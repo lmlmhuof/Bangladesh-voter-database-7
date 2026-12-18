@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:neu"]={"neuyaj":[489647,1101538]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:peg"]={"peguli":[371162],"pegu":[2650266]};

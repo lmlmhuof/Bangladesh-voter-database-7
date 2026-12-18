@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gid"]={"gidir":[99177],"gidu":[253473,570300,1686303],"gidorol":[404883],"gidari":[502949,1581151],"gidal":[2105046],"gidariya":[2307359]};

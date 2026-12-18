@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:goa"]={"goan":[1920692]};

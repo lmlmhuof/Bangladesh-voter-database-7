@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ife"]={"ifer":[220662],"ifemalaudinalajad":[340647],"ifem":[342497,202049,1891,10247,23651,191,2066,778729],"ifemaktarujaman":[542416],"ifes":[712306],"ifeme":[1180603],"ifej":[1761249]};

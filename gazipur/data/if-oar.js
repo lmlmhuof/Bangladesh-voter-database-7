@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oar"]={"oar":[2675951]};

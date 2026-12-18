@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lug"]={"lugona":[1647586,50034,496536,457877,48166]};

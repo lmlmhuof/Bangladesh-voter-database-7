@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pog"]={"pogori":[669768],"pogon":[947876],"pogarika":[964208],"pogor":[1035806,525844],"pogoda":[1496308],"pogola":[1834647],"pogand":[1856121]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rel"]={"relasek":[318308],"relukan":[696655],"relal":[1828014,1221],"relayet":[2192315]};

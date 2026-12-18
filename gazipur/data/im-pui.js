@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pui"]={"puika":[427761],"puita":[1813772],"puina":[1886557],"puiba":[2172175],"puiksar":[2175898],"pui":[2276205],"puibama":[2451146]};

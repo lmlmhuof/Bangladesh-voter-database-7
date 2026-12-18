@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lef"]={"lefaj":[100023,2623988],"lefaful":[888250]};

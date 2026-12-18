@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kag"]={"kagoji":[272192,608968,2,1097831],"kagoti":[635831,14535],"kagoj":[2308355]};

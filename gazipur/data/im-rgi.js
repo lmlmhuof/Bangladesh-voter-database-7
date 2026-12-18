@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rgi"]={"rgiyoma":[292462]};

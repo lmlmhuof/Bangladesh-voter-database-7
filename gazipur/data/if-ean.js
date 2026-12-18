@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ean"]={"ean":[2173346],"eanamul":[2727649]};

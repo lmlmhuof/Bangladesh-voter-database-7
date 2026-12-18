@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rtm"]={"rtmala":[1826664,64203]};

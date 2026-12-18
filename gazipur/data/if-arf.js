@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arf"]={"arfat":[2577590]};

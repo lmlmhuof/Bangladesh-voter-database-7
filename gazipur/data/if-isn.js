@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isn"]={"isnesius":[2701704]};

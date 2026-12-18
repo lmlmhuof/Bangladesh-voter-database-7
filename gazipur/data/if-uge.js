@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uge"]={"ugendr":[2179510,422655,12018]};

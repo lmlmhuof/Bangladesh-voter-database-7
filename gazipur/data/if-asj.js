@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asj"]={"asjob":[612360,1549231],"asjala":[2679341]};

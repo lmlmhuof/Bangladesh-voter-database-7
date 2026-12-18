@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bio"]={"biofi":[122732,1240102],"bio":[1342844],"biopi":[2196645,53],"bioli":[2303209],"biorani":[2675471],"bioti":[2684136,2]};

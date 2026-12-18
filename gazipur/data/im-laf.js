@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:laf"]={"lafiya":[56212,596052],"lafusa":[187341],"laforoja":[188340],"lafa":[416553,789199],"lafu":[467568],"lafojan":[586405],"lafi":[1026567],"lafila":[1310833]};

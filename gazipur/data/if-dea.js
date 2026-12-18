@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dea"]={"deakader":[1834113]};

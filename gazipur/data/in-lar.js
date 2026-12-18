@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lar"]={"larojina":[42355,147996],"larjina":[243570],"lara":[555783,373417,130922,1577792],"larisa":[560065],"laroju":[636739],"lart":[1702727,2505],"lari":[1825167],"laroma":[2632690]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gis"]={"gispoti":[551971,276],"gison":[1092612],"gisondr":[2512487]};

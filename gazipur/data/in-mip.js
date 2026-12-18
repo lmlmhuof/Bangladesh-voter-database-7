@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mip"]={"miptahol":[349221],"mipu":[1216681,396999],"miptaful":[1309847],"mipota":[1697538],"miporimol":[2687862],"mip":[2706345]};

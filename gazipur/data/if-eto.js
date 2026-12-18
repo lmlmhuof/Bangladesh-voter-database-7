@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eto"]={"etotaj":[54660],"etobar":[169242,966813],"etoraj":[594558,191513],"eto":[753696],"etoyar":[844386,273640],"etoyari":[1465452],"etoj":[1494838],"etoponidot":[1551464],"etoya":[2069400],"etobin":[2642486]};

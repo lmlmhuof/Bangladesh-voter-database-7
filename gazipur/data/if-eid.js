@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eid"]={"eid":[2666392]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fes"]={"fesu":[232575,118,44,912544,167042,330593],"fes":[1468552],"fesatulah":[1775799],"fesep":[2667877]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iat"]={"iat":[1054476]};

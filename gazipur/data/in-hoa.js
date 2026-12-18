@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hoa"]={"hoasen":[769961,279750,667842]};

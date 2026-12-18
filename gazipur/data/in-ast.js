@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ast"]={"astahar":[139923],"astina":[166582,2500272],"asta":[186948],"astan":[492208],"astikur":[1197412],"astab":[1776275],"astoron":[1776703],"astorononesa":[1787836],"astik":[2390315,79134],"astajul":[2427612],"ast":[2433570],"astomi":[2536751,162757],"astara":[2694517]};

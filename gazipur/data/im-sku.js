@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sku"]={"sku":[1080162],"skukori":[1695291]};

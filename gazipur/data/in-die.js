@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:die"]={"diem":[90676,1415,790654,154265,106971,652372,39226,5584,528389],"diemrasel":[90849],"diememodadul":[858036],"diemjosim":[1114583]};
