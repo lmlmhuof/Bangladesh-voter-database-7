@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oln"]={"olngkar":[1242306,1309970]};

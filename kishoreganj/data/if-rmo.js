@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rmo"]={"rmon":[862046,1053202],"rmo":[1386472],"rmotu":[2349721]};

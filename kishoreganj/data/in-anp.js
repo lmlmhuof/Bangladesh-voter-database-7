@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:anp"]={"anpona":[2650140]};

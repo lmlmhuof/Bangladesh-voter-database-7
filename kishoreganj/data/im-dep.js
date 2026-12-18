@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dep"]={"deputi":[10401,2594654],"depulir":[207225,332506,1287405],"depula":[217428],"depuli":[358725,523931,801008],"depoti":[1054386,1526455],"depotima":[1093428],"depoli":[1689019],"depa":[1730203],"depotir":[1835139,760346],"depoler":[2008115],"depodi":[2274454]};

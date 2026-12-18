@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fek"]={"fekir":[591507],"fekula":[794678,3580],"fekoni":[1124229],"fekuni":[1124652],"feker":[1796687],"fekarunesa":[1977084],"fekom":[2451288,26,126298],"fekar":[2505967]};

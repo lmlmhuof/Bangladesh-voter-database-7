@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kig"]={"kigan":[808706]};

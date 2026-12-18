@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pru"]={"prurusotom":[369597]};

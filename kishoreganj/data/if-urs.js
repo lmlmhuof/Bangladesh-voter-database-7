@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urs"]={"ursed":[173219,123]};

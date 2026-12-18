@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uln"]={"ulngobala":[1231108],"ulng":[1348433,857239]};

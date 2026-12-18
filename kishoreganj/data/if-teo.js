@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teo"]={"teohid":[112296,85357]};

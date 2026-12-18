@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:muf"]={"mufiya":[230551,966131,923392,145916],"mufoliha":[393279,246986],"mufoleha":[639831],"mufida":[1009061,14393],"mufunesa":[1114393],"mufija":[1179617,325779,692102],"mufeja":[1315482],"mufotur":[1659684],"mufotunesa":[1730155],"mufijunesa":[1979137],"mufila":[2632999]};

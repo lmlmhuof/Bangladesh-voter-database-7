@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rna"]={"rnabin":[2300427]};

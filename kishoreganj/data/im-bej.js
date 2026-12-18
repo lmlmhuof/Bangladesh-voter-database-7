@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bej"]={"bejunahar":[2146,176314],"bejer":[227287,1906156],"bejomata":[240755],"bejeroma":[252911],"bejari":[323206],"bejaner":[647827],"bejiya":[854690,53144,235287,3677,10953,883771],"bejesbori":[1115654,1368],"bejonti":[1197107],"bejura":[1340824,1022544],"bejar":[1546075],"bejor":[2022156]};

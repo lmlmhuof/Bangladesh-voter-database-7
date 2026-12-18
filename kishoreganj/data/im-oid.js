@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oid"]={"oida":[1852708]};

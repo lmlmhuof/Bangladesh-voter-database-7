@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oth"]={"othindr":[1915700],"othosondr":[2267128],"othi":[2674800]};

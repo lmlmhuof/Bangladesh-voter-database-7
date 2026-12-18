@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"tenuli":[43546],"tenir":[174469],"tenar":[234940],"tenu":[427930,461557,1499643,2995,62278,124],"ten":[813283],"tenor":[1011166],"tenestor":[2267390],"tena":[2377454]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bif"]={"bifin":[149102,1055199],"bifot":[890251,1589119,95886],"biforoj":[1686585],"bifol":[2582235]};

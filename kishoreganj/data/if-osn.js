@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osn"]={"osngkor":[2389876],"osnoda":[2390677]};

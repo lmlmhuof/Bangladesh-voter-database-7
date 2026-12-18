@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tno"]={"tnoju":[1388479]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ine"]={"inemforid":[306896],"inek":[640708],"inem":[850342,575622,321839],"inera":[2411515]};

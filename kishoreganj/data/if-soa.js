@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:soa"]={"soan":[239899,1918206],"soab":[1624669]};

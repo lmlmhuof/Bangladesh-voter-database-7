@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rku"]={"rkuseda":[49997,2553640]};

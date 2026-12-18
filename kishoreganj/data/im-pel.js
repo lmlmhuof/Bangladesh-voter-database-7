@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pel"]={"pelon":[721873],"pelu":[739496,1647362],"pelena":[1275392],"pela":[1384738,1027385,2],"pelema":[2325453]};

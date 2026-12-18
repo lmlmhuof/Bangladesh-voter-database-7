@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alt"]={"altamana":[1168605],"altaf":[1532338],"altajobin":[1668298]};

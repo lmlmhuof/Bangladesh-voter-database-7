@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uka"]={"ukal":[1103037,22385,75769],"ukanond":[2420868]};

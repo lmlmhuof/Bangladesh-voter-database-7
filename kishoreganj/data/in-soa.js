@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:soa"]={"soayeb":[300587],"soab":[308054,13878,445134,374036,484417,872323],"soabur":[1749978],"soarob":[2271826]};

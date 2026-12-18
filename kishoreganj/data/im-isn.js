@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isn"]={"isnahar":[1227296],"isnu":[1968610]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uyo"]={"uyomodin":[1781426],"uyonal":[2014118]};

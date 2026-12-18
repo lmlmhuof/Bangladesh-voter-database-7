@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:led"]={"leduna":[819356,967872,142],"ledu":[1822244,386850],"ledoyan":[2519431]};

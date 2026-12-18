@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ei"]={"ei":[1607605]};

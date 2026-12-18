@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pam"]={"pamu":[690682,21295,1794059],"pamosu":[933923],"pamur":[2354024]};

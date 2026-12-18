@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"dati":[371435],"datokan":[779092],"dat":[1764955,393308,75665,153615]};

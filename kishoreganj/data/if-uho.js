@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uho"]={"uhodin":[1489244],"uhomod":[1916288,660],"uhomad":[2192802]};

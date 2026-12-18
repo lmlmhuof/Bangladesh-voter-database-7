@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ein"]={"ein":[965034,933623]};

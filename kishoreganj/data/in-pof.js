@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pof"]={"pofiya":[650417,1526780]};

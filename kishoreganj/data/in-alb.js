@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alb"]={"albanuatu":[1245656],"albahar":[2583651],"albaki":[2646679,1886],"albeniya":[2680369],"albasar":[2692398]};

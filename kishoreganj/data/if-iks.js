@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iks"]={"iksokondor":[1951103]};

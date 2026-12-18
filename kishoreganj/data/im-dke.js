@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dke"]={"dker":[2032844]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ita"]={"itatulah":[58653],"itaj":[729035,658369,34757,252524,1009001]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nug"]={"nugur":[1133434],"nugendr":[1383992]};

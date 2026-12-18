@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lng"]={"lngu":[573344,176941,564565,870216,232738],"lngka":[1995297]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amr"]={"amrit":[659697,1321533,11129],"amrilogofur":[697997],"amr":[991004],"amrot":[1657446],"amrika":[2203216]};

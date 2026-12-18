@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ler"]={"lerosot":[2302208],"leres":[2671801,2100,6,1203]};

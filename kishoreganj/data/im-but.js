@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:but"]={"butoki":[338855],"butoni":[345507,156648,1468226],"butuni":[501989],"butula":[879328],"butir":[910957],"butol":[1017056],"buti":[1211690],"butuli":[1249862,504,76,193,42,91242],"butar":[1452743],"butoli":[1675987],"butu":[1891915,544985],"butulonesa":[1973851],"butuler":[1973877],"buter":[2302224],"butolojan":[2573277]};

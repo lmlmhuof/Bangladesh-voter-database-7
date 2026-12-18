@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rpa"]={"rpaso":[872126],"rpasu":[1275809]};

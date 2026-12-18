@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:obj"]={"objoy":[69042,1017245]};

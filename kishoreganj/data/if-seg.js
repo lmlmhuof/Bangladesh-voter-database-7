@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seg"]={"segar":[14420,1617542],"segun":[655855,369,1262511],"segad":[1194095,4,125],"segot":[1699965],"segen":[2346945]};

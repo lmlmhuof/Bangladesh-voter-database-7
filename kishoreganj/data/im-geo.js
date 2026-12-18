@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:geo"]={"geoya":[1420389],"geoloborer":[2424405]};

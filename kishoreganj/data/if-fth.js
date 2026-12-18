@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fth"]={"fthur":[306400,494623]};

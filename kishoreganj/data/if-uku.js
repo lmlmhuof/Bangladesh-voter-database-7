@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uku"]={"ukund":[1225414],"ukurodam":[2620158],"ukur":[2687984]};

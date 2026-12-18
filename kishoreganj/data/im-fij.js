@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fij"]={"fijado":[723612],"fijunesa":[814598,766734],"fijodar":[1032450,312816],"fijun":[1090234],"fijola":[1438239,320506],"fijon":[1527087],"fijodari":[1873981],"fijeda":[1968772],"fijuma":[2091899],"fijobula":[2461120]};

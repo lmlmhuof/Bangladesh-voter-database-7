@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ref"]={"refa":[214528,2008310,389589,13863,342,105],"refayet":[252135,2329],"refayatun":[454859],"refali":[774317],"refoti":[843455,1489661],"refosana":[1354874],"refatunesa":[1696728,721,705,2800],"refoka":[2100905],"refota":[2236020],"refiya":[2361749],"refuti":[2393756],"refaton":[2502916,6,116,80,1107],"reful":[2604810]};

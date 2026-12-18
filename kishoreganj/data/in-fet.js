@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fet"]={"fetema":[474995,1228015],"fetona":[2222691],"feter":[2372511]};

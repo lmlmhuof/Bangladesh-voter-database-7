@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:snu"]={"snu":[807852,69]};

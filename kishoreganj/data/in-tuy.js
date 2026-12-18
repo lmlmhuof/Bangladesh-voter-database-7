@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tuy"]={"tuya":[308680,905421,546643,844257],"tuyasin":[1107086],"tuyasi":[1172330],"tuyaha":[1345032],"tuyab":[1804528],"tuyani":[2251245],"tuyel":[2469154,3972,143604]};

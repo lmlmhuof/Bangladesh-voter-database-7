@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mfa"]={"mfa":[286696,253564,72839,1482320]};

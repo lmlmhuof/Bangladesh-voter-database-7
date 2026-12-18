@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dku"]={"dku":[599574,187605]};

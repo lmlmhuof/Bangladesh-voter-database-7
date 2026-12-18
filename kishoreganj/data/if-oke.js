@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oke"]={"okebor":[80698,1007297],"okeror":[1200289],"oken":[1427412]};

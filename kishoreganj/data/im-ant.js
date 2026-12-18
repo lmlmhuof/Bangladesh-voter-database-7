@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ant"]={"antiya":[1010693],"antela":[1334364],"antab":[1350289],"ant":[1422285,575404],"antaj":[2652707]};

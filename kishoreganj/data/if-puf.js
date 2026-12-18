@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:puf"]={"pufa":[893045,56,45556],"puful":[1943411,264537]};

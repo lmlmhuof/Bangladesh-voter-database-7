@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:beo"]={"beomik":[123445,2011,79489],"beolar":[1669306]};

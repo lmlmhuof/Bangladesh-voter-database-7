@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osn"]={"osnik":[367073,897887],"osngkor":[2389541]};

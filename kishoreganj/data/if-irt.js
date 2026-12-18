@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:irt"]={"irtajul":[1150310,112,200]};

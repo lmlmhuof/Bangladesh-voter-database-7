@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jne"]={"jnenoda":[149079,13,1352,220944,1544560],"jnenodabormon":[339309],"jnenota":[1234784,15]};

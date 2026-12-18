@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gut"]={"gutur":[1540581,248602],"gutumer":[1674456]};

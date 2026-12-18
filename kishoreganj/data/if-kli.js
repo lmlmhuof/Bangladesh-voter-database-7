@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kli"]={"klidas":[2259029],"klist":[2310141]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:alf"]={"alfatema":[165579,306436],"alfina":[2077003],"alfuler":[2671006]};

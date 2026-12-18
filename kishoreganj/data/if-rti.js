@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rti"]={"rtith":[2206731,569]};

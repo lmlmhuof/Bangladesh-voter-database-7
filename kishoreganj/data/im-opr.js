@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opr"]={"oproja":[988954],"opriya":[1358771,1030264,90482]};

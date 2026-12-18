@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:anm"]={"anm":[309398,534844,572046,2870],"anmor":[2410428]};
